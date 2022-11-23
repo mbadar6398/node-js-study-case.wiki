@@ -1,5 +1,3 @@
-# Study Case 1
-
 ## 0. Guidance
 
 - Create your own github account ([https://github.com/](https://github.com/))
